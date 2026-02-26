@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 17,
+  "summary": "Live food delivery website (Ashoka Sweets) with real-time order tracking, integrated payment gateway (Stripe/similar), and a professional modern UI. Menu includes Kesarvati sweets, Gulab Jamun, Rasgulla, Samosa, and Chilly Potato.",
+  "architectural_notes": [
+    "Real-time tracking requires WebSockets or polling (e.g., Socket.io or SSE)",
+    "Payment gateway integration should use Stripe or similar sandbox for demo"
+  ],
+  "known_issues": [
+    "Product names not showing on menu item cards (disappeared after product image integration)"
+  ],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Appetizing Indian sweet Kaju Pista Roll — layered cashew and pistachio roll slices on a clean white background (kaju-pista-roll.dim_400x300.png)\n- Appetizing Indian sweet Desi Ghee Son Papdi — flaky golden papdi squares with ghee sheen on a clean white background (desi-ghee-son-papdi.dim_400x300.png)\n- Appetizing Indian sweet Kaju Kalash — decorative cashew nut shaped kalash sweet on a clean white background (kaju-kalash.dim_400x300.png)\n- Appetizing Indian sweet Mathura Peda — round milk-based peda sweets with saffron garnish on a clean white background (mathura-peda.dim_400x300.png)\n- Appetizing Indian sweet Kaju Katori — cashew katori bowl shaped sweets on a clean white background (kaju-katori.dim_400x300.png)\n- Appetizing Indian sweet Kalakand — thick milky kalakand barfi squares garnished with pistachios on a clean white background (kalakand.dim_400x300.png)\n- Appetizing Indian sweet Kaccha Gola — raw sugar balls rolled in desiccated coconut on a clean white background (kaccha-gola.dim_400x300.png)\n- Appetizing Indian sweet Doodh Laddu — round milk-based laddu sweets garnished with silver leaf on a clean white background (doodh-laddu.dim_400x300.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-restaurant-menu-browsing-page-where-users-can-view-available-food-items-organized-by-category-e-g-burgers-pizza-drinks-desserts-each-with-a-name-description-price-and-an-add-to-cart-button",
+      "title": "Create a restaurant menu browsing page where users can view available food items organized by category (e.g., Burgers, Pizza, Drinks, Desserts), each with a name, description, price, and an 'Add to Cart' button.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-and-checkout-flow-where-users-can-review-selected-items-update-quantities-remove-items-and-proceed-to-checkout-store-orders-in-the-backend-with-a-unique-order-id-list-of-items-total-price-and-order-status",
+      "title": "Implement a shopping cart and checkout flow where users can review selected items, update quantities, remove items, and proceed to checkout. Store orders in the backend with a unique order ID, list of items, total price, and order status.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-a-stripe-payment-gateway-on-the-checkout-page-so-users-can-enter-card-details-and-complete-payment-on-successful-payment-update-the-order-status-to-paid-in-the-backend",
+      "title": "Integrate a Stripe payment gateway on the checkout page so users can enter card details and complete payment. On successful payment, update the order status to 'paid' in the backend.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-live-order-tracking-page-that-displays-the-real-time-status-of-an-order-using-a-visual-step-by-step-progress-tracker-order-statuses-must-progress-through-order-placed-preparing-out-for-delivery-delivered-the-backend-must-expose-functions-to-update-and-query-order-status-and-the-frontend-must-poll-for-status-updates-every-few-seconds-to-simulate-live-tracking",
+      "title": "Build a live order tracking page that displays the real-time status of an order using a visual step-by-step progress tracker. Order statuses must progress through: Order Placed → Preparing → Out for Delivery → Delivered. The backend must expose functions to update and query order status, and the frontend must poll for status updates every few seconds to simulate live tracking.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-implement-a-tetris-inspired-visual-theme-across-the-entire-application-use-a-dark-background-with-bright-neon-color-accents-e-g-neon-green-cyan-yellow-magenta-blocky-grid-inspired-ui-elements-pixel-art-style-typography-for-headings-and-tile-card-components-that-resemble-tetris-blocks-apply-the-theme-consistently-to-the-menu-cart-checkout-and-tracking-pages",
+      "title": "Design and implement a Tetris-inspired visual theme across the entire application. Use a dark background with bright neon color accents (e.g., neon green, cyan, yellow, magenta), blocky/grid-inspired UI elements, pixel-art-style typography for headings, and tile/card components that resemble Tetris blocks. Apply the theme consistently to the menu, cart, checkout, and tracking pages.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-navigation-header-with-the-app-logo-name-links-to-the-menu-and-order-tracking-pages-and-a-cart-icon-showing-the-current-item-count-badge",
+      "title": "Add a navigation header with the app logo/name, links to the menu and order tracking pages, and a cart icon showing the current item count badge.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-tetris-inspired-visual-theme-neon-colors-pixel-fonts-blocky-grid-ui-neon-glows-with-a-professional-modern-and-visually-sophisticated-design-system-use-an-elegant-color-palette-e-g-warm-neutrals-deep-charcoal-rich-accent-tones-like-amber-or-coral-refined-sans-serif-typography-smooth-rounded-cards-subtle-shadows-and-gradients-and-polished-transitions-apply-the-new-theme-consistently-across-all-pages-menu-cart-checkout-order-tracking-payment-success-and-payment-failure",
+      "title": "Replace the Tetris-inspired visual theme (neon colors, pixel fonts, blocky grid UI, neon glows) with a professional, modern, and visually sophisticated design system. Use an elegant color palette (e.g., warm neutrals, deep charcoal, rich accent tones like amber or coral), refined sans-serif typography, smooth rounded cards, subtle shadows and gradients, and polished transitions. Apply the new theme consistently across all pages: Menu, Cart, Checkout, Order Tracking, Payment Success, and Payment Failure.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-header-component-to-reflect-the-new-professional-branding-replace-any-tetris-pixel-art-logo-or-typography-with-a-clean-modern-logotype-for-quickbite-update-nav-link-styles-and-ensure-the-cart-icon-badge-uses-the-new-color-palette",
+      "title": "Update the Header component to reflect the new professional branding: replace any Tetris/pixel-art logo or typography with a clean, modern logotype for 'QuickBite', update nav link styles, and ensure the cart icon badge uses the new color palette.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-orderstatusstepper-component-to-use-the-new-professional-visual-style-replace-neon-colored-step-indicators-with-elegant-iconography-refined-active-completed-pending-state-styling-and-smooth-step-transitions-that-align-with-the-new-design-system",
+      "title": "Update the OrderStatusStepper component to use the new professional visual style: replace neon-colored step indicators with elegant iconography, refined active/completed/pending state styling, and smooth step transitions that align with the new design system.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-integrate-a-professional-app-logo-image-for-quickbite-a-clean-modern-food-delivery-brand-mark-and-a-hero-banner-image-for-the-menu-page-to-make-the-landing-experience-visually-rich-and-appetizing",
+      "title": "Generate and integrate a professional app logo image for QuickBite — a clean, modern food delivery brand mark — and a hero/banner image for the menu page to make the landing experience visually rich and appetizing.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-menu-page-category-filter-tabs-to-include-sweets-and-snacks-categories-so-the-newly-added-items-are-browsable-by-category-ensure-the-menu-item-cards-for-these-products-render-correctly-within-the-existing-professional-design-system",
+      "title": "Update the Menu page category filter tabs to include 'Sweets' and 'Snacks' categories so the newly added items are browsable by category. Ensure the menu item cards for these products render correctly within the existing professional design system.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-verify-the-menu-page-frontend-correctly-renders-menu-items-for-kaccha-gola-and-doodh-laddu-under-the-sweets-category-filter-tab-ensure-no-frontend-filtering-category-mapping-or-rendering-logic-excludes-these-items",
+      "title": "Verify the Menu page frontend correctly renders menu items for 'Kaccha Gola' and 'Doodh Laddu' under the Sweets category filter tab. Ensure no frontend filtering, category mapping, or rendering logic excludes these items.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-user-facing-text-labels-and-branding-references-across-the-entire-frontend-application-from-quickbite-to-ashoka-sweets-this-includes-the-header-component-logo-logotype-page-titles-meta-tags-in-index-html-footer-copyright-text-and-any-hardcoded-brand-name-strings-in-all-pages-menu-cart-checkout-order-tracking-payment-success-payment-failure",
+      "title": "Update all user-facing text, labels, and branding references across the entire frontend application from 'QuickBite' to 'Ashoka Sweets'. This includes the Header component logo/logotype, page titles, meta tags in index.html, footer copyright text, and any hardcoded brand name strings in all pages (Menu, Cart, Checkout, Order Tracking, Payment Success, Payment Failure).",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-individual-product-images-for-each-menu-item-currently-in-the-ashoka-sweets-menu-kesarvati-gulab-jamun-rasgulla-kaccha-gola-doodh-laddu-sweets-samosa-chilly-potato-snacks-each-image-should-be-an-appetizing-high-quality-food-photograph-style-illustration-on-a-clean-background-sized-at-400x300px",
+      "title": "Generate individual product images for each menu item currently in the Ashoka Sweets menu: Kesarvati, Gulab Jamun, Rasgulla, Kaccha Gola, Doodh Laddu (Sweets), Samosa, Chilly Potato (Snacks). Each image should be an appetizing, high-quality food photograph style illustration on a clean background, sized at 400x300px.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-menuitemcard-component-and-the-menuitem-data-model-type-to-support-an-optional-image-field-display-the-product-image-at-the-top-of-each-menu-item-card-above-the-category-badge-name-description-and-price-if-no-image-is-available-for-an-item-show-a-styled-placeholder-with-the-item-s-category-color-as-background-the-images-must-be-served-from-frontend-public-assets-generated-as-static-assets",
+      "title": "Update the MenuItemCard component and the MenuItem data model/type to support an optional image field. Display the product image at the top of each menu item card (above the category badge, name, description, and price). If no image is available for an item, show a styled placeholder with the item's category color as background. The images must be served from frontend/public/assets/generated/ as static assets.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-map-each-existing-menu-item-kesarvati-gulab-jamun-rasgulla-kaccha-gola-doodh-laddu-samosa-chilly-potato-to-its-corresponding-generated-image-file-in-the-frontend-this-mapping-should-be-maintained-in-the-frontend-codebase-e-g-a-constants-or-config-file-so-the-correct-image-is-associated-with-each-product-by-name",
+      "title": "Map each existing menu item (Kesarvati, Gulab Jamun, Rasgulla, Kaccha Gola, Doodh Laddu, Samosa, Chilly Potato) to its corresponding generated image file in the frontend. This mapping should be maintained in the frontend codebase (e.g., a constants or config file) so the correct image is associated with each product by name.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-product-images-for-each-of-the-8-new-sweets-menu-items-kaju-pista-roll-desi-ghee-son-papdi-kaju-kalash-mathura-peda-kaju-katori-kalakand-kaccha-gola-and-doodh-laddu-each-image-should-be-an-appetizing-high-quality-food-photograph-style-illustration-on-a-clean-background-sized-at-400x300px-serve-the-images-as-static-assets-from-frontend-public-assets-generated-and-update-the-productimages-constants-config-file-to-map-each-new-item-name-to-its-corresponding-image-file",
+      "title": "Generate product images for each of the 8 new Sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, and Doodh Laddu. Each image should be an appetizing, high-quality food photograph style illustration on a clean background, sized at 400x300px. Serve the images as static assets from frontend/public/assets/generated/ and update the productImages constants/config file to map each new item name to its corresponding image file.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Live real-time food order tracking system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Payment gateway integration (e.g., Stripe)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Restaurant menu and cart/ordering system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Replace Tetris-inspired UI with a professional, modern, eye-catching design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add menu products: Kesarvati sweets, Gulab Jamun, Rasgulla, Samosa, Chilly Potato",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add the following menu items to the backend's initial/seeded menu data with appropriate categories, descriptions, and prices: Kesarvati (Sweets category), Gulab Jamun (Sweets category), Rasgulla (Sweets category), Samosa (Snacks category), and Chilly Potato (Snacks category). Each item must have a name, description, price, and category.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Fix: Kaccha Gola and Doodh Laddu menu items not showing on the live site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Ensure 'Kaccha Gola' and 'Doodh Laddu' menu items are seeded/present in the backend's menu data under the 'Sweets' category with appropriate names, descriptions, and prices. Verify that the migration or initialization logic correctly inserts these items so they appear on the live menu page.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Fix: Website name/branding not updated to 'Ashoka Sweets' on the live site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Add product images to menu items",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Fix the MenuItemCard component so that each menu item's name is correctly rendered and visible on the card. After the product image integration, the item name text disappeared. Ensure the name is displayed prominently below the product image and above the price/category badge, and that no CSS overflow, z-index, absolute positioning, or conditional rendering logic is hiding or overriding the name element.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add new sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Dudh Laddu — all under the Sweets category with appropriate descriptions and prices",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add the following new menu items to the backend's seeded/initialized menu data under the 'Sweets' category with appropriate names, descriptions, and prices: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, and Doodh Laddu. Each item must have a name, a short appetizing description, a price, and the category set to 'Sweets'.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Update the frontend Menu page so that all 8 new sweets items (Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Doodh Laddu) are rendered correctly under the 'Sweets' category filter tab. Ensure no frontend filtering, category mapping, or rendering logic excludes these items.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Food Delivery Live Tracker",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

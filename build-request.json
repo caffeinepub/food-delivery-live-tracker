@@ -1,0 +1,94 @@
+{
+  "kind": "build_request",
+  "title": "Add new Sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Doodh Laddu",
+  "projectName": "Ashoka Sweets",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-20",
+      "text": "Add the following new menu items to the backend's seeded/initialized menu data under the 'Sweets' category with appropriate names, descriptions, and prices: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, and Doodh Laddu. Each item must have a name, a short appetizing description, a price, and the category set to 'Sweets'.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add kaju pista roll,desi ghee son papdi, kaju kalash, and various milk based mathura peda kaju katori and add kalakand ,kaccha gola ,dudh laddu in sweets"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Kaju Pista Roll appears in the backend menu data under the Sweets category",
+        "Desi Ghee Son Papdi appears in the backend menu data under the Sweets category",
+        "Kaju Kalash appears in the backend menu data under the Sweets category",
+        "Mathura Peda appears in the backend menu data under the Sweets category",
+        "Kaju Katori appears in the backend menu data under the Sweets category",
+        "Kalakand appears in the backend menu data under the Sweets category",
+        "Kaccha Gola appears in the backend menu data under the Sweets category",
+        "Doodh Laddu appears in the backend menu data under the Sweets category",
+        "All items have a name, description, price, and category field populated"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Update the frontend Menu page so that all 8 new sweets items (Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Doodh Laddu) are rendered correctly under the 'Sweets' category filter tab. Ensure no frontend filtering, category mapping, or rendering logic excludes these items.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add kaju pista roll,desi ghee son papdi, kaju kalash, and various milk based mathura peda kaju katori and add kalakand ,kaccha gola ,dudh laddu in sweets"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 8 new Sweets items are visible on the Menu page when the 'Sweets' category filter tab is selected",
+        "Each card displays the item name, description, price, and an Add to Cart button",
+        "No new items are hidden due to category mapping or filtering bugs",
+        "Existing menu items and categories are unaffected"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Generate product images for each of the 8 new Sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, and Doodh Laddu. Each image should be an appetizing, high-quality food photograph style illustration on a clean background, sized at 400x300px. Serve the images as static assets from frontend/public/assets/generated/ and update the productImages constants/config file to map each new item name to its corresponding image file.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add kaju pista roll,desi ghee son papdi, kaju kalash, and various milk based mathura peda kaju katori and add kalakand ,kaccha gola ,dudh laddu in sweets"
+        ]
+      },
+      "acceptanceCriteria": [
+        "An image file exists in frontend/public/assets/generated/ for each of the 8 new items",
+        "The productImages constants/config file maps each new item name to its image file path",
+        "Menu item cards for all 8 new items display their product image correctly",
+        "Items without a mapped image fall back to the styled placeholder"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not remove or modify any existing menu items (Kesarvati, Gulab Jamun, Rasgulla, Kaccha Gola, Doodh Laddu, Samosa, Chilly Potato)",
+    "All new items must be placed under the 'Sweets' category",
+    "Product images must be served as static assets from frontend/public/assets/generated/, not through the backend"
+  ],
+  "nonGoals": [
+    "Adding items to any category other than Sweets",
+    "Modifying the cart, checkout, or order tracking pages",
+    "Changing the overall design system or color palette",
+    "Modifying the Header, Footer, or OrderStatusStepper components"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Appetizing Indian sweet Kaju Pista Roll — layered cashew and pistachio roll slices on a clean white background (kaju-pista-roll.dim_400x300.png)",
+      "Appetizing Indian sweet Desi Ghee Son Papdi — flaky golden papdi squares with ghee sheen on a clean white background (desi-ghee-son-papdi.dim_400x300.png)",
+      "Appetizing Indian sweet Kaju Kalash — decorative cashew nut shaped kalash sweet on a clean white background (kaju-kalash.dim_400x300.png)",
+      "Appetizing Indian sweet Mathura Peda — round milk-based peda sweets with saffron garnish on a clean white background (mathura-peda.dim_400x300.png)",
+      "Appetizing Indian sweet Kaju Katori — cashew katori bowl shaped sweets on a clean white background (kaju-katori.dim_400x300.png)",
+      "Appetizing Indian sweet Kalakand — thick milky kalakand barfi squares garnished with pistachios on a clean white background (kalakand.dim_400x300.png)",
+      "Appetizing Indian sweet Kaccha Gola — raw sugar balls rolled in desiccated coconut on a clean white background (kaccha-gola.dim_400x300.png)",
+      "Appetizing Indian sweet Doodh Laddu — round milk-based laddu sweets garnished with silver leaf on a clean white background (doodh-laddu.dim_400x300.png)"
+    ],
+    "edits": []
+  }
+}

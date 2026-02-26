@@ -1,0 +1,25 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T08:22:31.333Z",
+  "summary": "The diff implements most of the required changes: backend migration adds all 8 new sweets items (REQ-20), the productImages constants file is updated with mappings for 6 of the 8 new items under the 'New sweets items' comment (REQ-22 partially), and the frontend Menu page description mentions a normalizeCategoryValue helper (REQ-21). However, no actual image files in frontend/public/assets/generated/ are shown as added in the diff for any of the 8 new items, and Kaccha Gola and Doodh Laddu are missing from the new sweets section of productImages.ts (they appear only as pre-existing entries).",
+  "missing_requirements": [
+    {
+      "id": "REQ-22",
+      "requirement": "Image files must exist in frontend/public/assets/generated/ for each of the 8 new items, and productImages must map all 8 new item names including Kaccha Gola and Doodh Laddu as new additions.",
+      "reason": "No PNG files are listed as added files anywhere in the diff. The productImages.ts file only shows 6 new entries under the '// New sweets items' comment; Kaccha Gola and Doodh Laddu appear only as pre-existing entries and their images were presumably already present, but the 6 newly added image files are not confirmed to exist as static assets.",
+      "evidence": [
+        "frontend/src/constants/productImages.ts"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.72,
+  "changed_files": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "frontend-file-summaries.txt",
+    "frontend/src/constants/productImages.ts",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.98 0.005 60;
+    --foreground: 0.18 0.02 40;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.02 40;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.02 40;
+
+    --primary: 0.62 0.18 42;
+    --primary-foreground: 0.99 0.005 60;
+
+    --secondary: 0.94 0.015 55;
+    --secondary-foreground: 0.28 0.03 40;
+
+    --muted: 0.94 0.01 55;
+    --muted-foreground: 0.52 0.03 45;
+
+    --accent: 0.62 0.18 42;
+    --accent-foreground: 0.99 0.005 60;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.99 0.005 60;
+
+    --border: 0.88 0.015 55;
+    --input: 0.88 0.015 55;
+    --ring: 0.62 0.18 42;
+
+    --success: 0.58 0.16 145;
+    --success-foreground: 0.99 0.005 60;
+
+    --warning: 0.72 0.18 75;
+    --warning-foreground: 0.18 0.02 40;
+
+    --radius: 0.75rem;
+
+    --shadow-sm: 0 1px 3px oklch(0.18 0.02 40 / 0.08), 0 1px 2px oklch(0.18 0.02 40 / 0.06);
+    --shadow-md: 0 4px 12px oklch(0.18 0.02 40 / 0.1), 0 2px 6px oklch(0.18 0.02 40 / 0.07);
+    --shadow-lg: 0 10px 30px oklch(0.18 0.02 40 / 0.12), 0 4px 12px oklch(0.18 0.02 40 / 0.08);
+  }
+
+  .dark {
+    --background: 0.14 0.02 40;
+    --foreground: 0.94 0.01 55;
+
+    --card: 0.18 0.02 40;
+    --card-foreground: 0.94 0.01 55;
+
+    --popover: 0.18 0.02 40;
+    --popover-foreground: 0.94 0.01 55;
+
+    --primary: 0.68 0.18 42;
+    --primary-foreground: 0.12 0.02 40;
+
+    --secondary: 0.24 0.025 40;
+    --secondary-foreground: 0.88 0.015 55;
+
+    --muted: 0.22 0.02 40;
+    --muted-foreground: 0.62 0.03 50;
+
+    --accent: 0.68 0.18 42;
+    --accent-foreground: 0.12 0.02 40;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.99 0.005 60;
+
+    --border: 0.28 0.025 40;
+    --input: 0.28 0.025 40;
+    --ring: 0.68 0.18 42;
+
+    --success: 0.62 0.16 145;
+    --success-foreground: 0.12 0.02 40;
+
+    --warning: 0.72 0.18 75;
+    --warning-foreground: 0.12 0.02 40;
+
+    --shadow-sm: 0 1px 3px oklch(0 0 0 / 0.3), 0 1px 2px oklch(0 0 0 / 0.2);
+    --shadow-md: 0 4px 12px oklch(0 0 0 / 0.35), 0 2px 6px oklch(0 0 0 / 0.25);
+    --shadow-lg: 0 10px 30px oklch(0 0 0 / 0.4), 0 4px 12px oklch(0 0 0 / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .shadow-card {
+    box-shadow: var(--shadow-sm);
+  }
+
+  .shadow-card-hover {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(
+      135deg,
+      oklch(0.62 0.18 42 / 0.9) 0%,
+      oklch(0.55 0.2 30 / 0.85) 100%
+    );
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

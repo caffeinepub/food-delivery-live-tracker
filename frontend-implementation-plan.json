@@ -1,0 +1,46 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add new Sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Doodh Laddu",
+  "requirements": [
+    {
+      "id": "REQ-21",
+      "summary": "Update the frontend Menu page to render all 8 new sweets items correctly under the 'Sweets' category filter tab",
+      "acceptanceCriteria": [
+        "All 8 new Sweets items are visible on the Menu page when the 'Sweets' category filter tab is selected",
+        "Each card displays the item name, description, price, and an Add to Cart button",
+        "No new items are hidden due to category mapping or filtering bugs",
+        "Existing menu items and categories are unaffected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Menu.tsx",
+          "operation": "modify",
+          "description": "Review and verify that the category filtering logic correctly handles the 'sweets' category from the backend Category enum. Ensure no frontend filtering, category mapping, or rendering logic excludes the new items. The backend will provide the 8 new items (Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, Doodh Laddu) with category set to 'sweets', and the Menu component must render them when the Sweets tab is selected."
+        },
+        {
+          "path": "frontend/src/components/MenuItemCard.tsx",
+          "operation": "modify",
+          "description": "Verify that the MenuItemCard component correctly displays items from the 'sweets' category. Ensure category badge normalization and display logic does not exclude or mislabel the new sweets items. The component should handle all 8 new items with their names, descriptions, prices, and product images (when available)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Wire generated product images for the 8 new Sweets menu items into the frontend as static assets",
+      "acceptanceCriteria": [
+        "An image file exists in frontend/public/assets/generated/ for each of the 8 new items",
+        "The productImages constants/config file maps each new item name to its image file path",
+        "Menu item cards for all 8 new items display their product image correctly",
+        "Items without a mapped image fall back to the styled placeholder"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/constants/productImages.ts",
+          "operation": "modify",
+          "description": "Add mappings for the 8 new sweets items to the productImages constant. Map each item name to its corresponding generated image file in frontend/public/assets/generated/: 'Kaju Pista Roll' to 'frontend/public/assets/generated/kaju-pista-roll.dim_400x300.png', 'Desi Ghee Son Papdi' to 'frontend/public/assets/generated/desi-ghee-son-papdi.dim_400x300.png', 'Kaju Kalash' to 'frontend/public/assets/generated/kaju-kalash.dim_400x300.png', 'Mathura Peda' to 'frontend/public/assets/generated/mathura-peda.dim_400x300.png', 'Kaju Katori' to 'frontend/public/assets/generated/kaju-katori.dim_400x300.png', 'Kalakand' to 'frontend/public/assets/generated/kalakand.dim_400x300.png', 'Kaccha Gola' to 'frontend/public/assets/generated/kaccha-gola.dim_400x300.png', and 'Doodh Laddu' to 'frontend/public/assets/generated/doodh-laddu.dim_400x300.png'. Ensure the getProductImage helper function correctly resolves these paths for the MenuItemCard component."
+        }
+      ]
+    }
+  ]
+}

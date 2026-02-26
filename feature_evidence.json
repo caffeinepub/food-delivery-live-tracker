@@ -1,0 +1,27 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-generate-product-images-for-each-of-the-8-new-sweets-menu-items-kaju-pista-roll-desi-ghee-son-papdi-kaju-kalash-mathura-peda-kaju-katori-kalakand-kaccha-gola-and-doodh-laddu-each-image-should-be-an-appetizing-high-quality-food-photograph-style-illustration-on-a-clean-background-sized-at-400x300px-serve-the-images-as-static-assets-from-frontend-public-assets-generated-and-update-the-productimages-constants-config-file-to-map-each-new-item-name-to-its-corresponding-image-file",
+      "featureTitle": "Generate product images for each of the 8 new Sweets menu items: Kaju Pista Roll, Desi Ghee Son Papdi, Kaju Kalash, Mathura Peda, Kaju Katori, Kalakand, Kaccha Gola, and Doodh Laddu. Each image should be an appetizing, high-quality food photograph style illustration on a clean background, sized at 400x300px. Serve the images as static assets from frontend/public/assets/generated/ and update the productImages constants/config file to map each new item name to its corresponding image file.",
+      "files": [
+        "frontend/src/constants/productImages.ts"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
